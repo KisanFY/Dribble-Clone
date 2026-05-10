@@ -1,0 +1,524 @@
+@font-face {
+    font-family: gilroy;
+    src: url(./Gilroy-Medium.ttf);
+}
+@font-face {
+    font-family: monoton;
+    src: url(./Monoton-Regular.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#page1{
+    height: 120%;
+    width: 100%;
+    position: relative;
+}
+#nav{
+    padding: 0 1.6vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 6vw;
+    width: 100%;
+    /* background-color: red; */
+}
+#nav-part1{
+    height: 100%;
+    width: 50%;
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+#nav-part1 h2{
+    font-size: 1vw;
+    font-family: "gilroy";
+    margin-right: 1vw;
+    font-weight: 600;
+}
+#nav-part1 h2:nth-last-child(1){
+    margin-right: 13vw;
+}
+#nav-part1 h2:hover{
+    color: rgb(99, 98, 98);
+    cursor: pointer;
+}
+#nav-part1 img{
+    margin-right: 4vw;
+    height: 6.7vw;
+    width:6.7vw;
+}
+#nav-part1 img:hover{
+    cursor: pointer;
+}
+#nav-part2{
+    /* height: 100%; */
+    width: 50%;
+    /* background-color: yellow; */
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    /* padding: 3vw; */
+}
+#nav-part2 button{
+    padding: 1vw 1.5vw;
+    border-radius: 50px;
+    background-color: black;
+    color: white;
+    font-weight: 600;
+    font-size: .9vw;
+    font-family: gilroy;
+    border: none;
+}
+#nav-part2 button:nth-child(1){
+    background-color: white;
+    color: black;
+   
+}
+#nav-part2 button:nth-child(2):hover{
+    background-color: rgb(37, 36, 36);
+    color: whitesmoke;
+}
+#nav-part2 button:hover{
+    color: rgb(99, 98, 98);
+    cursor: pointer;
+}
+
+
+#content{
+    height: 97%;
+    width: 100%;
+    padding-top: 2vw;
+    position: relative;
+    /* background-color: crimson; */
+}
+#content h4{
+    background-color: #F2B0EA;
+    width: fit-content;
+    position: relative;
+    padding: .6vw 1.8vw;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 50px;
+    font-size: .9vw;
+    font-family: gilroy;
+    margin-bottom: 2vw;
+}
+#content h1{
+    text-align: center;
+    font-size: 3.8vw;
+    font-family: gilroy;
+    font-weight: 600;
+    line-height: 4vw;
+    letter-spacing: 5px;
+}
+#content h3{
+    text-align: center;
+    margin-top: 1.9vw;
+    font-family: gilroy;
+    font-weight: 600;
+    margin-bottom: 1.9vw;
+    font-size: 1.1vw;
+}
+#content button{
+    width: fit-content;
+    position: relative;
+    padding: 1vw 1.4vw;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 50px;
+    font-size: .9vw;
+    background-color: black;
+    color: white;
+    margin-bottom: 5px;
+    margin-bottom: 4vw;
+    border: none;
+}
+#content button:hover{
+    background-color: rgb(37, 36, 36);
+    cursor: pointer;
+}
+#bottom{
+    height: 36%;
+    width: 100%;
+    /* background-color: red; */
+    white-space: nowrap;
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+#scroll{
+    /* position: relative; */
+    display: inline-block;
+    /* padding: 0vw .2vw; */
+    padding-left: .4vw;
+    height: 100%;
+    width: 100%;
+    /* background-color: blue; */
+    /* border: 2px solid; */
+    animation-name: anime;
+    animation-timing-function: linear;
+    animation-duration: 20s;
+    animation-iteration-count: infinite;
+}
+.elem{
+    display: inline-block;
+   height: 100%;
+   width: 13.8vw;
+   border-radius: 20px;
+   overflow: hidden;
+   position: relative;
+   margin-right: 2px;
+   /* background-color: yellow; */
+   /* border: 2px solid black; */
+}
+@keyframes anime {
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(calc(-100% - 4px));
+    }
+}
+.elem:hover{
+    cursor: pointer;
+}
+.img-bottom{
+    position: absolute;
+    bottom: 0;
+    background-color: transparent;
+    height: 40%;
+    width: 100%;
+    padding-left: 1vw;
+}
+.img-bottom h5{
+    position: absolute;
+    color: white;
+    top: 30%;
+    /* left: 5%; */
+    font-family: gilroy;
+    font-weight: 600;
+}
+.img-bottom h5:nth-child(2){
+    top: 45%;
+}
+.img-bottom h6{
+    bottom: 15%;
+    /* left: 0; */
+    padding: .2vw .4vw;
+    position: absolute;
+    display: inline-block;
+    color: white;
+    font-size: .7vw;
+    border: 1px solid white;
+    border-radius: 50px;
+    font-family: gilroy;
+}
+.img-bottom h6:nth-child(4){
+    margin-left: 34%;
+}
+.img-bottom h6:nth-child(5){
+    left: 58%;
+}
+.img-bottom h6:hover{
+    background-color: black;
+    border: black;
+}
+.elem video{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.elem img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+#page2{
+    height: 100%;
+    width: 100%;
+    /* background-color: #F2B0EA; */
+    padding: 0vw 6vw;
+
+}
+#page2 h1{
+    font-family: gilroy;
+    font-size: 3vw;
+    font-weight: 300;
+    text-align: center;
+    margin-bottom: 4vw;
+}
+#box1{
+    height: calc(100% - 5.6vw);
+    width: 100%;
+    /* background-color: red; */
+
+}
+.box{
+    display: inline-block;
+    height: 15vw;
+    width: 18vw;
+    margin: 0vw 1.75vw;
+    /* background-color: black; */
+    /* border:2px solid white; */
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    margin-bottom: 5vw;
+    transition: all ease 0.5s;
+}
+.box img{
+    /* display: none; */
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.box video{
+    /* display: none; */
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.box-bottom{
+    height: 40%;
+    width: 100%;
+    padding: 0vw 1vw;
+    position: absolute;
+    bottom: -40%;
+    background: linear-gradient(transparent,rgba(0, 0, 0, 0.749));
+    transition: all ease 0.5s;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.box:hover .box-bottom{
+    bottom: 0;
+    transition: all ease 0.5s;
+}
+.box:hover{
+    box-shadow: 2px 6px 10px rgba(0, 0, 0, 0.588);
+    transition: all ease 0.5s;
+}
+.box-bottom h3{
+    color: white;
+    font-family: gilroy;
+    font-weight: 200;
+    font-size: 1vw;
+}
+.box-bottom i{
+    color: black;
+    font-family: gilroy;
+    font-weight: 200;
+    font-size: 1.2vw;
+    padding: .5vw .56vw ;
+    border-radius: 50%;
+    background-color: white;
+}
+
+
+#page3{
+    height: 90%;
+    width: 100%;
+    /* background-color: red; */
+    position: relative;
+}
+#top3{
+    height: 25%;
+    width: 100%;
+    /* background-color: purple; */
+    /* border-bottom: 1px solid black; */
+}
+#top3 button{
+    background-color: black;
+    color: white;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: .8vw 1.5vw;
+    border-radius: 50px;
+    border: none;
+    font-weight: 600;
+    font-family: sans-serif;
+}
+#top3 button:hover{
+    background-color: rgb(37, 36, 36);
+    cursor: pointer;
+}
+#center3{
+    padding: .5vw .5vw;
+    height:33%;
+    width: 100%;
+    /* background-color: yellow; */
+    white-space: nowrap;
+    overflow-x: hidden;
+    overflow-y: hidden;
+  
+}
+@keyframes move {
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(-100%);
+    }
+}
+#scroll3{
+    display: inline-block;
+    height: 100%;
+    width: 100%;
+    /* background-color: red; */
+    animation-name: move;
+    animation-timing-function: linear;
+    animation-duration: 25s;
+    animation-iteration-count: infinite;
+}
+.elem3{
+    height: 90%;
+    width: 15%;
+    display: inline-block;
+    margin-right: 1.4vw;
+    border-radius: 10px;
+    /* background-color: green; */
+}
+.elem3:hover{
+    box-shadow: 5px 0px 20px rgba(0, 0, 0, 0.167);
+    cursor: pointer;
+
+}
+.elem3-top{
+    height: 70%;
+    width: 100%;
+    /* background-color: orange; */
+    border-radius: 15px;
+    overflow: hidden;
+}
+.elem3-top img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    
+}
+.elem3-bottom{
+    height: 30%;
+    width: 100%;
+    /* background-color: purple; */
+    position: relative;
+}
+.elem3-bottom h5{
+    font-family: gilroy;
+    font-size: 1vw;
+    position: absolute;
+    top: 30%;
+}
+#bottom3{
+    height: 30%;
+    width: 100%;
+    /* background-color: red; */
+}
+#bottom3-top{
+    height: 50%;
+    width: 100%;
+    /* background-color: yellow; */
+    display: flex;
+    margin-top: 3.5vw;
+}
+#bottom3-top-right{
+    height: 100%;
+    width: 20%;  
+    /* background-color: crimson; */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-right: 11vw;
+    padding-left: 0vw;
+}
+#bottom3-top-right i{
+    font-size: 1.5vw;
+}
+#bottom3-top-right i:hover{
+    cursor: pointer;
+}
+#bottom3-top-left{
+    height: 100%;
+    width: 80%;
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-left: 7vw;
+}
+#bottom3-top-left h5{
+    font-family: gilroy;
+    font-size: .9vw;
+    font-weight: 600;
+}
+#bottom3-top-left h5:hover{
+    cursor: pointer;
+}
+#bottom3-top-left img{
+    padding: 0 2vw;
+    height: 100%;
+    width: 1;
+    /* object-fit: cover; */
+  
+}
+
+
+
+
+#bottom3-bottom{
+    height: 50%;
+    width: 100%;
+    /* background-color: rgb(9, 250, 230); */
+    margin-top:1vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10vw;
+}
+#bottom3-bottom-left{
+    height: 100%;
+    width: 30%;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+#bottom3-bottom-left h5{
+    font-family: gilroy;
+    font-size: .9vw;
+    font-weight: 50;
+    color: rgb(106, 102, 102);
+}
+#bottom3-bottom-left h6{
+    font-family: gilroy;
+    font-size: .9vw;
+    font-weight: 50;
+    color: rgb(106, 102, 102);
+}
+#bottom3-bottom-left h6:hover{
+    cursor: pointer;
+}
+#bottom3-bottom-right{
+    height: 100%;
+    width: 40%;
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+#bottom3-bottom-right h6{
+    font-size: .9vw;
+    font-family: gilroy;
+    font-weight: 50;
+    color: rgb(106, 102, 102);
+}
+#bottom3-bottom-right h6:hover{
+    cursor: pointer;
+}
